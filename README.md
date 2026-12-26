@@ -219,8 +219,8 @@ I'm a **Scientist-B at C-DOT** (Centre for Development of Telematics), where I b
 ### <img align="center" src="https://github.com/ParthJohri/ParthJohri/blob/readME/icons/activity.gif"  width="25"/> Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Nilgiri 0.1.0](https://github.com/ParthJohri/nilgiri-theme/releases/tag/v0.1.0) in [ParthJohri/nilgiri-theme](https://github.com/ParthJohri/nilgiri-theme)
-2. 🗣 Commented on [#1](https://github.com/ParthJohri/ParthJohri/pull/1#issuecomment-2267439196) in [ParthJohri/ParthJohri](https://github.com/ParthJohri/ParthJohri)
+1. 🚀 Published release [Nilgiri 0.2.0](https://github.com/ParthJohri/nilgiri-theme/releases/tag/v0.2.0) in [ParthJohri/nilgiri-theme](https://github.com/ParthJohri/nilgiri-theme)
+2. 🚀 Published release [Nilgiri 0.1.0](https://github.com/ParthJohri/nilgiri-theme/releases/tag/v0.1.0) in [ParthJohri/nilgiri-theme](https://github.com/ParthJohri/nilgiri-theme)
 3. 🗣 Commented on [#128](https://github.com/newwwie/newwwie.com/pull/128#issuecomment-2258763293) in [newwwie/newwwie.com](https://github.com/newwwie/newwwie.com)
 4. 💪 Opened PR [#128](https://github.com/newwwie/newwwie.com/pull/128) in [newwwie/newwwie.com](https://github.com/newwwie/newwwie.com)
 5. 🗣 Commented on [#126](https://github.com/newwwie/newwwie.com/issues/126#issuecomment-2242632304) in [newwwie/newwwie.com](https://github.com/newwwie/newwwie.com)
